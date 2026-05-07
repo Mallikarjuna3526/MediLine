@@ -16,10 +16,10 @@ const features = [
 ]
 
 const stats = [
-  { value: '10K+', label: 'Active Patients' },
-  { value: '500+', label: 'Verified Doctors' },
-  { value: '50K+', label: 'Appointments' },
-  { value: '99.9%', label: 'Uptime' },
+  { value: 'Demo', label: 'Patient Portal' },
+  { value: 'v1.0', label: 'Platform Version' },
+  { value: 'Fast', label: 'Digital Records' },
+  { value: 'Secure', label: 'Health Data' },
 ]
 
 export default function Landing() {
@@ -56,7 +56,7 @@ export default function Landing() {
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
                 <Zap className="w-4 h-4" />
-                Next-Generation Healthcare Platform
+                MediLink Demonstration Project
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6">
                 Your Health, <br />
@@ -148,8 +148,8 @@ export default function Landing() {
       <section className="py-20 bg-muted/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold mb-4">Trusted by <span className="gradient-text">Thousands</span></h2>
-            <p className="text-muted-foreground">See what our users are saying about MediLink</p>
+            <h2 className="text-3xl font-bold mb-4">Modern <span className="gradient-text">Healthcare</span> Interface</h2>
+            <p className="text-muted-foreground">A clean and intuitive experience for patients and providers</p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {[
@@ -181,8 +181,8 @@ export default function Landing() {
       <section id="cta" className="py-20">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-            <h2 className="text-3xl font-bold mb-4">Ready to Transform Your <span className="gradient-text">Healthcare Experience</span>?</h2>
-            <p className="text-muted-foreground mb-8 max-w-xl mx-auto">Join thousands of patients and doctors who trust MediLink for their healthcare management needs.</p>
+            <h2 className="text-3xl font-bold mb-4">Experience the <span className="gradient-text">Future of Healthcare</span></h2>
+            <p className="text-muted-foreground mb-8 max-w-xl mx-auto">Explore the features and workflow of our modern healthcare management system.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button size="lg" className="text-base px-8 h-12" asChild>
                 <Link to="/register">Create Free Account <ArrowRight className="w-4 h-4 ml-2" /></Link>
@@ -212,7 +212,7 @@ export default function Landing() {
             </div>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <Globe className="w-4 h-4" />
-              <span>© 2024 MediLink. All rights reserved.</span>
+              <span>© {new Date().getFullYear()} MediLink Demo. Built for showcase purposes.</span>
             </div>
           </div>
         </div>
